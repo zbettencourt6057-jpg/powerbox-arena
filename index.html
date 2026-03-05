@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PowerBox Arena</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <h1>PowerBox Arena</h1>
+      <div id="status">Connecting...</div>
+      <div id="timers">Round: --:--</div>
+      <div id="stats">Kills: 0 | Deaths: 0 | HP: 100</div>
+      <div id="power">Power: None</div>
+      <div id="help">
+        WASD move · Mouse look · Left click attack · Collect neon boxes for powers
+      </div>
+    </div>
+
+    <div id="leaderboard"></div>
+    <div id="announcement"></div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
